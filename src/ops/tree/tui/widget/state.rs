@@ -452,7 +452,7 @@ impl TreeWidgetState {
             return;
         }
         self.ensure_visible_nodes(tree);
-        
+
         // Using hardcoded node ID for root node as it is used elsewhere.
         if let Some(root_node) = tree.node(NodeId(0)) {
             let iter_ids = root_node.children().iter().map(|node_id| node_id.0);
